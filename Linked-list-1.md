@@ -20,7 +20,7 @@ SinglyLinkedListNode* insertNodeAtTail(SinglyLinkedListNode* head, int data)
     return head;
 }
 ~~~
-###2] Insert a node at a specific position in a linked list
+### 2] Insert a node at a specific position in a linked list
 ~~~ * Complete the 'insertNodeAtPosition' function below.
  *
  * The function is expected to return an INTEGER_SINGLY_LINKED_LIST.
